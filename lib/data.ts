@@ -6,7 +6,6 @@ export const siteConfig = {
   name: "Shubham Machindra Jadhav",
   initials: "SJ",
   email: "shubhsjadhav01@gmail.com",
-  phone: "+91-9307685962",
   linkedin: "https://www.linkedin.com/in/shubham-jadhav-2aa1a0321/",
   github: "https://github.com/shubhsJadhav95",
   portfolio: "https://shubhjadhav01.devcloudzone.store/",

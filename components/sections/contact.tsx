@@ -1,4 +1,4 @@
-import { Mail, Link2, GitBranch, Phone, ExternalLink } from "lucide-react";
+import { Mail, Link2, GitBranch, ExternalLink } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { siteConfig } from "@/lib/data";
 
@@ -37,13 +37,6 @@ export function ContactSection() {
 
           {/* Secondary links */}
           <div className="flex flex-wrap justify-center gap-6">
-            <a
-              href={`tel:${siteConfig.phone}`}
-              className="flex items-center gap-2 text-sm text-[hsl(var(--muted-foreground))] hover:text-[hsl(var(--foreground))] transition-colors"
-            >
-              <Phone className="h-4 w-4" />
-              {siteConfig.phone}
-            </a>
             <a
               href={siteConfig.github}
               target="_blank"
